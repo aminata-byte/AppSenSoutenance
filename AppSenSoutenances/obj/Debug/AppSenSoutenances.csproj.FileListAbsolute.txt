@@ -1,0 +1,14 @@
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\bin\Debug\AppSenSoutenances.exe
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\bin\Debug\AppSenSoutenances.exe.config
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.csproj.AssemblyReference.cache
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.frmConnexion.resources
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.frmMDI.resources
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.Properties.Resources.resources
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.csproj.GenerateResource.cache
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.csproj.CoreCompileInputs.cache
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.exe
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.pdb
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\bin\Debug\AppSenSoutenances.pdb
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.Views.Parametre.frmAnneeAcademique.resources
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.Views.Parametre.frmProfesseur.resources
+C:\Users\amina\source\repos\SenSoutenance\AppSenSoutenances\obj\Debug\AppSenSoutenances.Views.Parametre.frmSession.resources

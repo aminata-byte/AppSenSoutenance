@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmProfesseur.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Parametre\\frmProfesseur.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmProfesseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Parametre\\frmProfesseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Parametre\\frmAnneeAcademique.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Parametre\\frmAnneeAcademique.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Views\\Parametre\\frmAnneeAcademique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmProfesseur.resx",
+              "DocumentMoniker": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmProfesseur.resx",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmProfesseur.resx",
+              "ToolTip": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmProfesseur.resx",
+              "RelativeToolTip": "Views\\Parametre\\frmProfesseur.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-05T00:02:38.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmProfesseur.cs",
+              "DocumentMoniker": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmProfesseur.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmProfesseur.cs",
+              "ToolTip": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmProfesseur.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmProfesseur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T00:02:33.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAnneeAcademique.resx",
+              "DocumentMoniker": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.resx",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmAnneeAcademique.resx",
+              "ToolTip": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.resx",
+              "RelativeToolTip": "Views\\Parametre\\frmAnneeAcademique.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-05T00:02:29.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmAnneeAcademique.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmAnneeAcademique.Designer.cs",
+              "ToolTip": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.Designer.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmAnneeAcademique.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T00:02:15.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmAnneeAcademique.cs",
+              "DocumentMoniker": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.cs",
+              "RelativeDocumentMoniker": "Views\\Parametre\\frmAnneeAcademique.cs",
+              "ToolTip": "C:\\Users\\amina\\source\\repos\\SenSoutenance\\AppSenSoutenances\\Views\\Parametre\\frmAnneeAcademique.cs",
+              "RelativeToolTip": "Views\\Parametre\\frmAnneeAcademique.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T00:02:13.618Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
